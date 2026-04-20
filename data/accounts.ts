@@ -1,0 +1,207 @@
+/**
+ * VIP Accounts Data
+ * Danh sách tài khoản VIP - Mỗi account 1 dòng để dễ thêm/sửa
+ * 
+ * Cấu trúc: { username: string, password: string, displayName?: string }
+ */
+
+export interface VIPAccount {
+    username: string;
+    password: string;
+    displayName?: string;
+}
+
+// ============ DANH SÁCH TÀI KHOẢN VIP ============
+// Thêm mỗi tài khoản 1 dòng theo format: { username: "...", password: "...", displayName: "..." },
+
+export const VIP_ACCOUNTS: VIPAccount[] = [
+    { username: "admin", password: "Hoaithanh@2", displayName: "Quản trị viên" },
+    { username: "huonggiangpc89@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "diemthuan.truongtanthuan@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "dangtranbinh123@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "ntntuyet0281@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "hunglekieu@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "Anhnguyet166@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "ducanhhagi45@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "aubinhdinh2023@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "nguyenthanh.k31@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "kieuanh.s2hh@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "nguyenquangloc.td@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "lethanhxuantukiet@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "lebaochau18042005@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "maria.doantrang@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "mcuongvt82@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "tranthimylinh151174@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "admin", password: "admin", displayName: "GV" },
+    { username: "admin1", password: "admin", displayName: "Giáo viên" },
+    { username: "tranhuyenthnd@gmail.com", password: "123456", displayName: "GV" },
+    { username: "phamthihiep.kd@elc.vn", password: "SKKN100", displayName: "GV" },
+    { username: "Buihuusonkx@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "nhantrannsg@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "chutrinhtayninh@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "Xhuong91@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "Hoangha220488@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "ngthuynhi2011gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "duonghangdtntls@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "nguyenthoa2306dn@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "nguyenphuongnhi1807@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "hatran105.hp@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "Nguyenlinh16594@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "nguyenhang27101986@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "lananh98bnn@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "trananhtuuyen@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "linh.tonghoang@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "0353504969", password: "SKKN100", displayName: "GV" },
+    { username: "chulinhchitihon@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "minhly2411@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "torangdaylipc1@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "viet2903edu@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "freelife0510@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "phantruongduy1981@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "Belam088@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "duongle2512@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "minhtrang", password: "SKKN100", displayName: "GV" },
+    { username: "petnguyenhoang@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "slowsoftst@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "hoangnhancva86@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "lanuyen79@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "jullyxuan1983@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "trivvt@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "thuyhoaiagrai@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "myfuture579@gmail.com", password: "SKKN100", displayName: "GV" },
+    { username: "haloch2010@gmail.com", password: "123456", displayName: "GV2" },
+    { username: "baubinna@gmail.com", password: "123456", displayName: "GV3" },
+    { username: "ducoanhdangthao@gmail.com", password: "123456", displayName: "GV4" },
+    { username: "khoi5nct@gmail.com", password: "123456", displayName: "GV5" },
+    { username: "huynhbaodang.py@gmail.com", password: "123456", displayName: "GV6" },
+    { username: "baotrang95@gmail.com", password: "123456", displayName: "GV7" },
+    { username: "nhuthanh12111995@gmail.com", password: "123456", displayName: "GV8" },
+    { username: "ngthuynhi2011@gmail.com", password: "123456", displayName: "GV9" },
+    { username: "hieuthao.hbc@gmail.com", password: "123456", displayName: "GV10" },
+    { username: "0889727208qa@gmail.com", password: "123456", displayName: "GV11" },
+    { username: "duonganhthu93@gmail.com", password: "123456", displayName: "GV12" },
+    { username: "nguyenthaiminh196@gmail.com", password: "123456", displayName: "GV13" },
+    { username: "Viethungnvmt@gmail.com", password: "123456", displayName: "GV14" },
+    { username: "phi.tt13.h27@gmail.com", password: "SKKN100", displayName: "GV15" },
+    { username: "nguyenhuucss@gmail.com", password: "SKKN100", displayName: "GV16" },
+    { username: "thuongtin.ledat@gmail.com", password: "SKKN100", displayName: "GV17" },
+    { username: "hadayhoc2@gmail.com", password: "SKKN100", displayName: "GV18" },
+    { username: "huynhthisam25@gmail.com", password: "SKKN100", displayName: "GV19" },
+    { username: "ngocthanhluong2023@gmail.com", password: "SKKN100", displayName: "GV20" },
+    { username: "phongc3vvk@gmail.com", password: "SKKN100", displayName: "GV21" },
+    { username: "hnguyenthiminhhuong@gmail.com", password: "SKKN100", displayName: "GV22" },
+    { username: "tranvanvinh.sqtt@gmail.com", password: "SKKN100", displayName: "GV23" },
+    { username: "hanh.tran@ngs.edu.vn", password: "123456", displayName: "GV" }
+];
+
+// ============ HÀM XÁC THỰC ============
+
+export const authenticateUser = (username: string, password: string): VIPAccount | null => {
+    const account = VIP_ACCOUNTS.find(
+        acc => acc.username === username && acc.password === password
+    );
+    return account || null;
+};
+
+// Lưu trạng thái đăng nhập vào localStorage
+export const saveLoginState = (account: VIPAccount) => {
+    localStorage.setItem('vip_user', JSON.stringify({
+        username: account.username,
+        displayName: account.displayName || account.username,
+        loginTime: new Date().toISOString()
+    }));
+};
+
+export const getLoggedInUser = (): { username: string; displayName: string } | null => {
+    const data = localStorage.getItem('vip_user');
+    if (data) {
+        try {
+            return JSON.parse(data);
+        } catch {
+            return null;
+        }
+    }
+    return null;
+};
+
+export const logout = () => {
+    localStorage.removeItem('vip_user');
+};
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
